@@ -78,3 +78,5 @@ Una sola mala decisión, instalar software desde una fuente comprometida, bastó
 - Rapid7. ProFTPD-1.3.3c Backdoor Command Execution. Módulo de Metasploit `exploit/unix/ftp/proftpd_133c_backdoor`.
 - OSVDB-69562 / BID-45150. ProFTPD Compromised Source Backdoor.
 - Congreso de la República de Colombia. Ley 1273 de 2009, delitos informáticos.
+
+LINK VIDEO: https://youtu.be/SEIDoOaiSSI
